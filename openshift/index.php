@@ -6,7 +6,7 @@
 $names = [
     'az' => 'Azerbaijan', 'co' => 'Colombia', 'et' => 'Ethiopia',
     'ge' => 'Georgia', 'jm' => 'Jamaica', 'ke' => 'Kenya',
-    'kg' => 'Kyrgyzstan', 'rw' => 'Rwanda', 'tj' => 'Tajikistan',
+    'kg' => 'Kyrgyzstan', 'mz' => 'Mozambique', 'rw' => 'Rwanda', 'tj' => 'Tajikistan',
     'tz' => 'Tanzania', 'ua' => 'Ukraine', 'ua-sea' => 'Ukraine (marine)',
     'ug' => 'Uganda', 'uz' => 'Uzbekistan', 'vn' => 'Vietnam',
 ];
